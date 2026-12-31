@@ -17,7 +17,7 @@ Turn your WhatsApp chats into illustrated, story-ready images. An AI agent does 
 ## How it works
 
 1. **Export** 5 to 10 chats from WhatsApp, including some groups. Open a chat, tap the menu, then *Export chat*, **without media**.
-2. **Attach** the exported files and the skill to a conversation with Claude or Muse.
+2. **Attach** the exported files and the skill to a conversation with your AI assistant. It needs to accept files and run Python.
 3. **Send this:**
 
    ```
@@ -52,8 +52,8 @@ Screens without enough data are skipped.
 
 | File | Use it for |
 |---|---|
-| [`retrospectiva-do-zap.txt`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.txt) | everything in one file, for Claude, Muse and other agents that can run Python |
-| [`retrospectiva-do-zap.skill`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.skill) | saving it as a skill in Claude |
+| [`retrospectiva-do-zap.txt`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.txt) | everything in one file, for any AI agent that can run Python |
+| [`retrospectiva-do-zap.skill`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.skill) | assistants that support saved skills |
 | [`retrospectiva-do-zap/`](retrospectiva-do-zap) | reading or changing the source |
 
 ### Run it yourself
@@ -79,7 +79,7 @@ Transforme suas conversas do WhatsApp em telas ilustradas para o Story. Quem faz
 ## Como fazer
 
 1. **Exporte** de 5 a 10 conversas do WhatsApp, com grupos no meio. Abra a conversa, toque no menu e em *Exportar conversa*, **sem mídia**.
-2. **Anexe** os arquivos exportados e a skill numa conversa com o Claude ou o Muse.
+2. **Anexe** os arquivos exportados e a skill numa conversa com a sua IA. Ela precisa aceitar arquivos e rodar Python.
 3. **Mande isto:**
 
    ```
@@ -114,8 +114,8 @@ As telas sem dados suficientes são puladas.
 
 | Arquivo | Para que serve |
 |---|---|
-| [`retrospectiva-do-zap.txt`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.txt) | tudo num arquivo só, para Claude, Muse e outros agentes que rodem Python |
-| [`retrospectiva-do-zap.skill`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.skill) | salvar como skill no Claude |
+| [`retrospectiva-do-zap.txt`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.txt) | tudo num arquivo só, para qualquer agente de IA que rode Python |
+| [`retrospectiva-do-zap.skill`](https://github.com/artificial-futurist/retrospectiva-do-zap/releases/latest/download/retrospectiva-do-zap.skill) | assistentes que guardam skills |
 | [`retrospectiva-do-zap/`](retrospectiva-do-zap) | ler ou mudar o código |
 
 Testado com exportações simuladas de iPhone e Android. Se a sua falhar, [abra uma issue](https://github.com/artificial-futurist/retrospectiva-do-zap/issues) só com a mensagem de erro, nunca com as conversas.
@@ -123,3 +123,5 @@ Testado com exportações simuladas de iPhone e Android. Se a sua falhar, [abra 
 ---
 
 [MIT license](LICENSE). The bundled fonts, Dela Gothic One and Familjen Grotesk, use the OFL license. Independent project, not affiliated with WhatsApp, Meta, Instagram or Anthropic.
+
+Co-created with Claude · Cocriado com Claude
