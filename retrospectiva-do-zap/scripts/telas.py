@@ -19,13 +19,11 @@ def capa(B, ano, largo=False):
     if largo:  # 1920x1080
         g = B.art(f'<path d="M930 250 Q930 130 1050 130 H2000 V1100 H1130 L950 1210 L1000 1100 Q930 1090 930 980 Z" fill="{LI}"></path>' + conf)
         for a in [('borboleta', 1010, 190, 230, -10), ('coruja', 1270, 150, 250, 6), ('galo', 1560, 170, 250, -6), ('figurinha', 1000, 430, 270, 8), ('mozao', 1255, 380, 390, -5), ('podcaster', 1630, 420, 290, 8), ('sindico', 980, 730, 300, -6), ('rajada', 1290, 740, 310, 5), ('fantasma', 1600, 700, 340, -4)]: g += B.P(*a)
-        g += B.big('O seu', 90, 180, 120, MI) + B.big(ano, 80, 300, 330, LI, ls=-.05, maxw=800) + B.big('no WhatsApp', 90, 590, 104, MI, maxw=780) + B.big('agora.', 90, 710, 120, PK)
-        return g + B.tag('feito com Claude', 92, 900, 46, MI, IN)
+        return g + B.big('O seu', 90, 220, 120, MI) + B.big(ano, 80, 340, 330, LI, ls=-.05, maxw=800) + B.big('no WhatsApp', 90, 630, 104, MI, maxw=780) + B.big('agora.', 90, 750, 120, PK)
     g = B.art(f'<path d="M-40 960 Q-40 840 80 840 H1000 Q1120 840 1120 960 V2000 H-40 Z M150 850 L90 740 L330 850 Z" fill="{LI}"></path>' + conf)
     for a in [('coruja', 40, 890, 270, -8), ('borboleta', 400, 850, 260, 6), ('galo', 760, 880, 280, 8), ('podcaster', -40, 1140, 330, 6), ('figurinha', 770, 1140, 330, -8), ('mozao', 270, 1080, 540, -4),
               ('sindico', -30, 1500, 380, -5), ('fantasma', 700, 1470, 420, 6), ('rajada', 330, 1610, 400, 4)]: g += B.P(*a)
-    g += B.big('O seu', 66, 226, 118, MI) + B.big(ano, 52, 320, 420, LI, ls=-.05, maxw=976) + B.big('no WhatsApp', 66, 660, 82, MI) + B.big('agora.', 66 + int(largura('no WhatsApp', 82, 'titulo', -82 * .03)) + 26, 660, 82, PK)
-    return g + B.tag('feito com Claude', 330, 1560, 52, MI, IN, rot=-3)
+    return g + B.big('O seu', 66, 226, 118, MI) + B.big(ano, 52, 320, 420, LI, ls=-.05, maxw=976) + B.big('no WhatsApp', 66, 660, 82, MI) + B.big('agora.', 66 + int(largura('no WhatsApp', 82, 'titulo', -82 * .03)) + 26, 660, 82, PK)
 
 
 def monta(d, B):
@@ -198,7 +196,7 @@ def barras(B, p, d, rosto1):
 
 def convite(B):
     s = B.big('Faça o seu', 66, 236, 142, MI) + B.tx('Dá pra fazer só com o celular', 72, 396, 54, LI)
-    for i, (k, c, t, x) in enumerate([('sindico', PK, 'Escolha', 'de 5 a 10 conversas, com grupos no meio'), ('podcaster', LI, 'Exporte', 'no WhatsApp: abra a conversa, menu, Exportar conversa, sem mídia'), ('mozao', TO, 'Anexe', 'os arquivos e a skill numa conversa com o Claude ou o Muse')]):
+    for i, (k, c, t, x) in enumerate([('sindico', PK, 'Escolha', 'de 5 a 10 conversas, com grupos no meio'), ('podcaster', LI, 'Exporte', 'no WhatsApp: abra a conversa, menu, Exportar conversa, sem mídia'), ('mozao', TO, 'Anexe', 'os arquivos e a skill na conversa com sua IA')]):
         y = 510 + i * 222; s += B.art(f'<rect x="72" y="{y}" width="936" height="196" rx="44" fill="{c}"></rect>') + B.P(['coruja', 'galo', 'pingue'][i], 92, y + 18, 156) + B.big(t, 276, y + 28, 58, IN) + B.tx(x, 278, y + 96, 36, IN, w=700)
     s += B.art(f'<path d="M116 1190 H964 Q1008 1190 1008 1234 V1450 Q1008 1494 964 1494 H250 L150 1560 L170 1494 H116 Q72 1494 72 1450 V1234 Q72 1190 116 1190 Z" fill="{MI}"></path>') + B.tx('E mande isto:', 112, 1216, 36, CO) + B.tx('Use a skill anexada e faça a minha retrospectiva do WhatsApp. Antes, me pergunte se quero fotos ou apelidos no top 5 e quem é meu mozão.', 112, 1268, 44, IN, w=850)
     return s
